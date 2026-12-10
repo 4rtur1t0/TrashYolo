@@ -108,25 +108,7 @@ if __name__ == '__main__':
     reader.release()
     cv2.destroyAllWindows()
 
-    # display_size = (1200, 1200)
-    # while True:
-    #     ret, frame = cap.read()
-    #     if not ret:
-    #         break
-    #     # Ejecutar YOLO sobre el frame (BGR de OpenCV es aceptado)
-    #     results = model(frame, conf=0.3, verbose=True)
-    #     # Dibujar las detecciones en la imagen
-    #     annotated_frame = results[0].plot()
-    #     annotated_frame = cv2.resize(annotated_frame, display_size)
-    #     # Mostrar resultado
-    #     cv2.imshow('YOLO + OpenCV', annotated_frame)
-    #
-    #     # Salir     con la tecla 'q'
-    #     if cv2.waitKey(1) & 0xFF == ord('q'):
-    #         break
-    #
-    # cap.release()
-    # cv2.destroyAllWindows()
+
 
 
 
